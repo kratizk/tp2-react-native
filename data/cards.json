@@ -1,0 +1,72 @@
+[
+    {
+        "id": "1",
+        "title": "Facebook",
+        "description": "Reste en contact avec tes amis et découvre des communautés.",
+        "image": "https://www.ecranmobile.fr/photo/art/grande/74608259-51872822.jpg?v=1692091784",
+        "url": "https://www.facebook.com"
+    },
+    {
+        "id": "2",
+        "title": "Netflix",
+        "description": "Regarde films et séries en streaming, recommandations personnalisées.",
+        "image": "https://images.ctfassets.net/4cd45et68cgf/4nBnsuPq03diC5eHXnQYx/d48a4664cdc48b6065b0be2d0c7bc388/Netflix-Logo.jpg",
+        "url": "https://www.netflix.com"
+    },
+    {
+        "id": "3",
+        "title": "LinkedIn",
+        "description": "Développe ton réseau professionnel et trouve des opportunités de carrière.",
+        "image": "https://www.guideduportage.com/wp-content/uploads/2021/09/logo-linkedin.png",
+        "url": "https://www.linkedin.com"
+    },
+    {
+        "id": "4",
+        "title": "Spotify",
+        "description": "Écoute des millions de titres et découvre de nouvelles playlists.",
+        "image": "https://www.scdn.co/i/_global/open-graph-default.png",
+        "url": "https://www.spotify.com"
+    },
+    {
+        "id": "5",
+        "title": "Apple TV",
+        "description": "Regarde des films et séries Apple TV+ et accède à tes apps préférées.",
+        "image": "https://cdn.mos.cms.futurecdn.net/D4sMA58kV8xFZNjZ8C45aU.jpg",
+        "url": "https://www.apple.com/apple-tv-plus/"
+    },
+    {
+        "id": "6",
+        "title": "Apple Music",
+        "description": "Accède à des millions de chansons et radios exclusives.",
+        "image": "https://www.mactrast.com/wp-content/uploads/2025/02/Apple-Music-banner.png",
+        "url": "https://www.apple.com/apple-music/"
+    },
+    {
+        "id": "7",
+        "title": "Instagram",
+        "description": "Partage des photos et des vidéos, suis tes créateurs préférés.",
+        "image": "https://www.arcane.run/hubfs/Imported_Blog_Media/Instagram%20lance%20la%20fonctionnalit%C3%A9%20Shopping%20sur%20IGTV.png",
+        "url": "https://www.instagram.com"
+    },
+    {
+        "id": "8",
+        "title": "YouTube",
+        "description": "Regarde, partage et téléverse des vidéos sur la plus grande plateforme vidéo.",
+        "image": "https://lh3.googleusercontent.com/3zkP2SYe7yYoKKe47bsNe44yTgb4Ukh__rBbwXwgkjNRe4PykGG409ozBxzxkrubV7zHKjfxq6y9ShogWtMBMPyB3jiNps91LoNH8A=s500",
+        "url": "https://www.youtube.com"
+    },
+    {
+        "id": "9",
+        "title": "X (Twitter)",
+        "description": "Partage des pensées en temps réel et suis l'actualité mondiale.",
+        "image": "https://pbs.twimg.com/card_img/1978596879912091648/cHaU_EYf?format=png&name=orig",
+        "url": "https://twitter.com"
+    },
+    {
+        "id": "10",
+        "title": "GitHub",
+        "description": "Héberge et collabore sur du code avec des développeurs du monde entier.",
+        "image": "https://cdn.prod.website-files.com/63be620d63863b897c02c28a/6477657755c46a6f4965855f_github_large.png",
+        "url": "https://github.com"
+    }
+]
